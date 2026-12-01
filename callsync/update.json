@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
+ "versionCode": 9,
+ "versionName": "1.8",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "252ab390bdcecbc76bb14f9883d8060097f29898f534b02de327690e45258811",
- "notes": "6시간 주기, 진행 상황 표시, 중복 올리기 방지, 한 달 지난 원본 정리, 통화 기록·번호별 히스토리·받아쓰기 보기"
+ "sha256": "9e3c1d52edda22c3baaaa7f92cd1a4db717a39ec263afc01befe3609082b7ac6",
+ "notes": "다시 눌러도 보내던 작업을 끊지 않음, 여러 건은 알림을 띄운 채 보냄(10분 제한 회피), 멈춘 까닭 기록"
 }
