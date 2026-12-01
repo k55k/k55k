@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
+ "versionCode": 6,
+ "versionName": "1.5",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "335119ece86e59f9030e2f7fff098504890cc83ce88786bd091316aaacd8d0b6",
- "notes": "업데이트 주소 수정, 두 녹음 폴더(Call·TPhoneCallRecords) 인식, [업데이트] 버튼"
+ "sha256": "26700d3132fef2ff69c121a0c01ac5b18f5177adecaa575a2684a2f379e5cc8c",
+ "notes": "VPN(Tailscale 등)이 켜져 있어도 Wi-Fi에서 올리기"
 }
