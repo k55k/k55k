@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "2.1",
+ "versionCode": 13,
+ "versionName": "2.2",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "66667c6e29eaabc4fc91c28eaf804f5b8834e4dd47e25369459a4360b93c8e8a",
- "notes": "업무/비업무, 휴대폰 연락처 이름, 삼성 '통화 이름_' 파일 이름 읽기"
+ "sha256": "b8827390f08ab1b2c4de86cbe14df18abd2f73980dea1355186a9e3370a6bf7c",
+ "notes": "긴 보내기 뒤 '401' 고침 — 구글 토큰을 끝나기 전에·401 때마다 새로 받음"
 }
