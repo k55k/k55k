@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "2.0",
+ "versionCode": 12,
+ "versionName": "2.1",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "ad29bccbc76d5bccabc1ee580ffc83e4b36fc4807546603218e13afde329457f",
- "notes": "업무/비업무 나눠 보기, 휴대폰 연락처 이름 쓰기(보낸 녹음 번호만 PC 로)"
+ "sha256": "66667c6e29eaabc4fc91c28eaf804f5b8834e4dd47e25369459a4360b93c8e8a",
+ "notes": "업무/비업무, 휴대폰 연락처 이름, 삼성 '통화 이름_' 파일 이름 읽기"
 }
