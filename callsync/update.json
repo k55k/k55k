@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
+ "versionCode": 7,
+ "versionName": "1.6",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "26700d3132fef2ff69c121a0c01ac5b18f5177adecaa575a2684a2f379e5cc8c",
- "notes": "VPN(Tailscale 등)이 켜져 있어도 Wi-Fi에서 올리기"
+ "sha256": "e2511de90f5ded1787740909cb4c6bddc44cc417c97f13289bda3596721baa88",
+ "notes": "업데이트를 시스템 설치 화면으로 (안드로이드 15+ 자기 갱신 차단 대응)"
 }
