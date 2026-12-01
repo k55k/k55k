@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
+ "versionCode": 11,
+ "versionName": "2.0",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "9e3c1d52edda22c3baaaa7f92cd1a4db717a39ec263afc01befe3609082b7ac6",
- "notes": "다시 눌러도 보내던 작업을 끊지 않음, 여러 건은 알림을 띄운 채 보냄(10분 제한 회피), 멈춘 까닭 기록"
+ "sha256": "ad29bccbc76d5bccabc1ee580ffc83e4b36fc4807546603218e13afde329457f",
+ "notes": "업무/비업무 나눠 보기, 휴대폰 연락처 이름 쓰기(보낸 녹음 번호만 PC 로)"
 }
