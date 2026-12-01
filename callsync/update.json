@@ -1,0 +1,7 @@
+{
+ "versionCode": 5,
+ "versionName": "1.4",
+ "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
+ "sha256": "335119ece86e59f9030e2f7fff098504890cc83ce88786bd091316aaacd8d0b6",
+ "notes": "업데이트 주소 수정, 두 녹음 폴더(Call·TPhoneCallRecords) 인식, [업데이트] 버튼"
+}
