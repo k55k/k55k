@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "2.3",
+ "versionCode": 15,
+ "versionName": "2.4",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "a15a31a4e04cb7c61448cb32c4434e5e1e5362efb5704a7e51e5ac82fe955052",
- "notes": "사진 보내기 — [사진 보내기]로 골라서, 또는 갤러리 [공유] → '회사 PC로 사진 보내기'. 회사 PC far_data\\photos 에 저장"
+ "sha256": "17441826a2270dbe682ccce6e5b7539fa7ff2afe8590e8bdacda106338cada9e",
+ "notes": "FAR 보내기 — 앱을 열면 카메라, 찍은 사진은 바로 회사 PC 로(사진첩 Pictures/FAR 에도 저장). 통화녹음·사진 보내기는 오른쪽 위 ☰"
 }
