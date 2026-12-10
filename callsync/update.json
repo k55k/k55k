@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "2.2",
+ "versionCode": 14,
+ "versionName": "2.3",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "b8827390f08ab1b2c4de86cbe14df18abd2f73980dea1355186a9e3370a6bf7c",
- "notes": "긴 보내기 뒤 '401' 고침 — 구글 토큰을 끝나기 전에·401 때마다 새로 받음"
+ "sha256": "a15a31a4e04cb7c61448cb32c4434e5e1e5362efb5704a7e51e5ac82fe955052",
+ "notes": "사진 보내기 — [사진 보내기]로 골라서, 또는 갤러리 [공유] → '회사 PC로 사진 보내기'. 회사 PC far_data\\photos 에 저장"
 }
