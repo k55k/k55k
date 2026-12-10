@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "2.4",
+ "versionCode": 16,
+ "versionName": "2.5",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "17441826a2270dbe682ccce6e5b7539fa7ff2afe8590e8bdacda106338cada9e",
- "notes": "FAR 보내기 — 앱을 열면 카메라, 찍은 사진은 바로 회사 PC 로(사진첩 Pictures/FAR 에도 저장). 통화녹음·사진 보내기는 오른쪽 위 ☰"
+ "sha256": "7756def83b05d7e24fd8e08b1f27cdf9d102422fcbba76019a4b8b1cf1d4fd08",
+ "notes": "FAR 보내기 2.5 — 카메라 4:3 최고 해상도(약 3000x4000), 셔터 소리 없앰, 찍은 크기 표시"
 }
