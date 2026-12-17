@@ -1,7 +1,7 @@
 {
- "versionCode": 16,
- "versionName": "2.5",
+ "versionCode": 17,
+ "versionName": "2.6",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "7756def83b05d7e24fd8e08b1f27cdf9d102422fcbba76019a4b8b1cf1d4fd08",
- "notes": "FAR 보내기 2.5 — 카메라 4:3 최고 해상도(약 3000x4000), 셔터 소리 없앰, 찍은 크기 표시"
+ "sha256": "658402c63038c96d9ba0556741ae3e200fe4fcf0eca1afaa176e601e6f66d4cd",
+ "notes": "FAR 보내기 2.6 — 보내기 대기 목록 화면, 사진·녹음 지금 보내기 버튼"
 }
