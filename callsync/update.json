@@ -1,7 +1,7 @@
 {
- "versionCode": 17,
- "versionName": "2.6",
+ "versionCode": 18,
+ "versionName": "2.7",
  "url": "https://k55k.github.io/k55k/callsync/callsync.apk",
- "sha256": "658402c63038c96d9ba0556741ae3e200fe4fcf0eca1afaa176e601e6f66d4cd",
- "notes": "FAR 보내기 2.6 — 보내기 대기 목록 화면, 사진·녹음 지금 보내기 버튼"
+ "sha256": "8db940d6bf8066cba0cd2caae3012b772d9777fb77397cf81b3b46b575594cac",
+ "notes": "FAR 보내기 2.7 — 말로 남기기(녹음해서 보내기), 다른 앱의 [공유]로 글·링크·파일 무엇이든 보내기"
 }
